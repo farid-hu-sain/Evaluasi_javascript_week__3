@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p class="card">hello world</p>
+    <p class="card">halo dunia</p>
+    <p class="card">yahoo sekai</p>
+
+   <script>
+  const colors = ["red", "yellow", "green"];
+  document.querySelectorAll(".card").forEach((card, i) => {
+    card.textContent = `Kartu ke-${i + 1} — sudah diperbarui`;
+    card.style.backgroundColor = colors[i % colors.length];
+    card.style.padding = "12px";
+    card.style.margin = "8px";
+    card.style.borderRadius = "8px";
+  });
+</script>
+</body>
+</html>
